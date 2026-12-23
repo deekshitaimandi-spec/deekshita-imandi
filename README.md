@@ -1,4 +1,4 @@
-# Hi, I'm Deekshita! 👋
+# Hello Deekshita here
 
 ### Computing & Information Technologies Student
 
